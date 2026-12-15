@@ -1,0 +1,454 @@
+expense_id,expense_date,description,category,amount,payment_mode
+1,2026-05-03,Vegetable market,Groceries,1380.11,Cash
+2,2026-10-18,Cafe coffee,Dining,1257.56,Credit Card
+3,2026-07-26,Pharmacy medicines,Health,452.83,UPI
+4,2026-10-24,Misc transfer,,264.26,UPI
+5,2026-04-07,Restaurant lunch,Dining,624.9,Cash
+6,2026-09-18,Petrol,Transport,220.49,Credit Card
+7,2026-02-28,Month-end grocery top-up,Groceries,745.45,UPI
+8,2026-04-30,Month-end subscription renewal,Entertainment,499.0,Credit Card
+9,2026-09-05,Zomato order,Dining,584.53,UPI
+10,2026-06-21,Cafe coffee,Dining,1496.65,UPI
+11,2026-10-11,Netflix,Entertainment,318.04,Debit Card
+12,2026-04-27,Supermarket weekly shop,Groceries,1645.81,Cash
+13,2026-07-30,Uber ride,Transport,438.59,Cash
+14,2026-10-06,Metro recharge,Transport,364.09,Debit Card
+15,2026-05-01,Monthly house rent,Rent,15000.0,UPI
+16,2026-07-19,Flipkart order,Shopping,555.23,Debit Card
+17,2026-02-26,Metro recharge,Transport,199.19,Credit Card
+18,2026-05-31,Books and stationery,,1200.76,Cash
+19,2026-06-02,Auto fare,Transport,496.82,Cash
+20,2026-07-03,Spotify subscription,Entertainment,941.62,Credit Card
+21,2026-05-09,Supermarket weekly shop,Groceries,665.8,Cash
+22,2026-05-10,Zomato order,,992.52,UPI
+23,2026-03-31,Month-end subscription renewal,Entertainment,499.0,Credit Card
+24,2026-10-12,Netflix,Entertainment,1231.55,Cash
+25,2026-04-21,Restaurant lunch,Dining,376.41,Cash
+26,2026-10-27,Restaurant lunch,Dining,1475.06,Cash
+27,2026-09-27,Water bill,Utilities,346.74,Credit Card
+28,2026-02-24,Movie tickets,Entertainment,1159.77,UPI
+29,2026-10-08,Petrol,Transport,433.37,Cash
+30,2026-10-31,Month-end grocery top-up,Groceries,523.21,UPI
+31,2026-08-28,Vegetable market,Groceries,945.1,Credit Card
+32,2026-07-31,Month-end subscription renewal,Entertainment,499.0,Credit Card
+33,2026-02-08,Petrol,Transport,534.5,Credit Card
+34,2026-02-07,Uber ride,Transport,484.01,Cash
+35,2026-08-26,Uber ride,Transport,383.82,Debit Card
+36,2026-05-06,Flipkart order,Shopping,2582.65,Debit Card
+37,2026-10-10,Cafe coffee,Dining,1320.78,UPI
+38,2026-07-01,Flipkart order,Shopping,3264.95,Credit Card
+39,2026-07-31,Auto fare,Transport,497.94,Debit Card
+40,2026-09-15,Auto fare,Transport,527.8,UPI
+41,2026-01-17,Netflix,Entertainment,1460.96,UPI
+42,2026-09-20,Doctor consultation,Health,1930.5,Cash
+43,2026-07-16,Metro recharge,transport,108.32,Credit Card
+44,2026-01-22,Gym membership,Health,1927.02,Debit Card
+45,2026-07-31,Restaurant lunch,Dining,319.18,Credit Card
+46,2026-10-24,Cafe coffee,Dining,373.43,Debit Card
+47,2026-10-23,Refund - Restaurant lunch,Dining,-124.04,Credit Card
+48,2026-08-10,Flipkart order,Shopping,919.95,Cash
+49,2026-06-14,Petrol,Transport,638.15,Credit Card
+50,2026-08-11,Swiggy dinner,Dining,681.07,Debit Card
+51,2026-06-16,Auto fare,Transport,355.32,Debit Card
+52,2026-05-20,Mobile recharge,Utilities,241.38,Credit Card
+53,2026-06-22,Swiggy dinner,Dining,843.93,UPI
+54,2026-01-24,Big Bazaar groceries,Groceries,1315.05,UPI
+55,2026-09-15,Supermarket weekly shop,Groceries,1321.7,Debit Card
+56,2026-07-19,Swiggy dinner,Dining,1351.04,UPI
+57,2026-04-16,Metro recharge,Transport,615.64,Debit Card
+58,2026-10-23,Restaurant lunch,Dining,248.08,Credit Card
+59,2026-02-25,Swiggy dinner,Dining,416.2,Cash
+60,2026-10-12,Uber ride,Transport,489.76,UPI
+61,2026-09-12,Cafe coffee,Dining,434.34,Credit Card
+62,2026-10-17,Milk and eggs,Groceries,653.67,UPI
+63,2026-10-27,Milk and eggs,Groceries,1487.07,Credit Card
+64,2026-07-11,Spotify subscription,Entertainment,1214.67,UPI
+65,2026-10-09,Vegetable market,Groceries,1552.44,Cash
+66,2026-04-12,Water bill,Utilities,1258.43,UPI
+67,2026-05-11,Uber ride,Transport,629.3,Debit Card
+68,2026-01-12,Swiggy dinner,Dining,1496.52,Credit Card
+69,01-07-2026,Supermarket weekly shop,Groceries,711.72,UPI
+70,2026-03-15,Shoes,Shopping,2047.56,Credit Card
+71,2026-03-07,Gaming credits,Entertainment,1047.65,Cash
+72,2026-10-20,Internet bill,Utilities,1286.5,Debit Card
+73,2026-08-13,Electricity bill,Utilities,897.95,Cash
+74,2026-01-22,Uber ride,Transport,513.84,UPI
+75,2026-10-30,Cafe coffee,Dining Out,870.0,Cash
+76,2026-09-13,Petrol,Transport,514.68,UPI
+77,2026-01-19,Supermarket weekly shop,Groceries,347.67,UPI
+78,2026-06-21,Supermarket weekly shop,Groceries,1753.58,Cash
+79,2026-06-05,Cafe coffee,Dining,1330.61,Cash
+80,2026-03-09,Milk and eggs,Groceries,1207.24,Debit Card
+81,2026-03-26,Internet bill,Utilities,435.77,UPI
+82,2026-08-28,Supermarket weekly shop,Groceries,939.41,UPI
+83,2026-08-06,Online course fee,Education,1008.33,Credit Card
+84,2026-03-18,Big Bazaar groceries,Groceries,1551.89,Credit Card
+85,2026-06-28,Restaurant lunch,Dining,1440.38,Cash
+86,2026-08-03,Swiggy dinner,Dining,1163.26,UPI
+87,2026-02-28,Month-end subscription renewal,Entertainment,499.0,Credit Card
+88,2026-04-14,Petrol,Transport,67.41,Debit Card
+89,2026-01-05,Spotify subscription,Entertainment,1219.31,Cash
+90,2026-02-19,Big Bazaar groceries,Groceries,428.48,Cash
+91,2026-03-17,Shoes,Shopping,3278.07,Credit Card
+92,2026-01-09,Zomato order,Dining,474.28,Debit Card
+93,2026-10-12,Cash withdrawal ATM,,342.28,UPI
+94,2026-01-10,Shoes,Shopping,1053.55,UPI
+95,2026-02-18,Online course fee,Education,1209.42,Credit Card
+96,2026-10-05,Water bill,Utilities,255.68,UPI
+97,2026-02-18,Petrol,Transport,134.11,Credit Card
+98,2026-03-11,Auto fare,Transport,568.61,Debit Card
+99,2026-02-06,Restaurant lunch,Dining,202.8,Cash
+100,2026-04-20,Amazon order,Shopping,3222.27,Credit Card
+101,2026-09-27,Swiggy dinner,,1071.15,UPI
+102,2026-03-29,Big Bazaar groceries,Groceries,438.45,Cash
+103,2026-02-17,Uber ride,Transport,217.09,Cash
+104,2026-05-04,Zomato order,Dining,720.92,UPI
+105,2026-09-10,Restaurant lunch,Dining,367.64,UPI
+106,2026-05-20,Refund - Swiggy dinner,DINING,-1208.4,Cash
+107,2026-05-28,Milk and eggs,Groceries,572.76,Credit Card
+108,2026-05-23,Vegetable market,Groceries,953.23,Debit Card
+109,2026-03-24,Netflix,Entertainment,834.62,Cash
+110,2026-09-03,Metro recharge,Transport,419.01,Cash
+111,2026-07-04,Uber ride,Transport,332.89,Debit Card
+112,2026-06-17,Milk and eggs,Groceries,1233.95,Cash
+113,2026-05-31,Electricity bill,Utilities,1799.32,Debit Card
+114,2026-07-05,Uber ride,Transport,566.08,Cash
+115,2026-03-26,Petrol,Transport,531.34,Credit Card
+116,2026-06-10,Supermarket weekly shop,Groceries,1520.35,UPI
+117,2026-03-13,Metro recharge,Transport,565.16,Credit Card
+118,2026-09-02,Metro recharge,Transport,271.24,Debit Card
+119,2026-07-26,Pharmacy medicines,Health,452.83,UPI
+120,2026-06-15,Big Bazaar groceries,Groceries,771.78,Debit Card
+121,2026-01-19,Uber ride,Transport,472.74,UPI
+122,2026-10-23,Uber ride,Transport,224.76,UPI
+123,2026-10-06,Shoes,,1730.41,UPI
+124,2026-05-18,Vegetable market,Groceries,1335.91,Cash
+125,2026-03-05,Metro recharge,Transport,234.96,UPI
+126,2026-04-23,Auto fare,Transport,190.7,Debit Card
+127,2026-02-15,Metro recharge,Transport,80.35,UPI
+128,2026-04-30,Month-end grocery top-up,Groceries,681.35,UPI
+129,2026-10-10,Flipkart order,Shopping,859.09,Debit Card
+130,2026-08-30,Electricity bill,Utilities,1579.38,Cash
+131,2026-05-31,Swiggy dinner,Dining,1013.17,Debit Card
+132,2026-04-06,Zomato order,dining,538.2,Debit Card
+133,2026-03-01,Monthly house rent,Rent,15000.0,UPI
+134,2026-10-03,Metro recharge,Transport,284.27,Cash
+135,2026-07-27,Restaurant lunch,Dining,1000.35,Debit Card
+136,2026-07-31,Auto fare,Transport,104.18,Cash
+137,2026-09-14,Netflix,Entertainment,1063.09,Credit Card
+138,2026-07-01,Monthly house rent,Rent,15000.0,UPI
+139,2026-07-25,Vegetable market,Groceries,1210.6,Debit Card
+140,2026-02-04,Metro recharge,Transport,445.39,Debit Card
+141,2026-06-04,Restaurant lunch,Dining,219.95,Credit Card
+142,2026-04-25,Petrol,Transport,562.07,Cash
+143,2026-09-02,Water bill,Utilities,1598.59,UPI
+144,2026-06-28,Zomato order,Dining,1002.7,Credit Card
+145,2026-02-02,Gaming credits,Entertainment,828.85,Credit Card
+146,2026-09-11,Metro recharge,Transport,399.64,Credit Card
+147,2026-06-01,Monthly house rent,Rent,15000.0,UPI
+148,2026-08-20,Milk and eggs,,871.36,Debit Card
+149,2026-03-07,Petrol,Transport,259.8,Credit Card
+150,2026-04-09,Restaurant lunch,Dining,527.95,UPI
+151,2026-01-28,Uber ride,Transport,569.89,Cash
+152,2026-09-02,Uber ride,Transport,474.57,Cash
+153,2026-07-08,Vegetable market,Groceries,1231.34,Credit Card
+154,2026-03-25,Vegetable market,Groceries,1255.67,Debit Card
+155,2026-01-30,Mobile recharge,Utilities,1605.96,Debit Card
+156,2026-09-10,Restaurant lunch,Dining,1036.54,Debit Card
+157,2026-08-31,Month-end grocery top-up,Groceries,473.71,UPI
+158,2026-02-01,Shoes,Shopping,2674.06,UPI
+159,2026-06-19,Petrol,Transport,190.14,Cash
+160,2026-03-02,Zomato order,Dining,975.54,Debit Card
+161,2026-05-18,Big Bazaar groceries,Groceries,1074.94,Credit Card
+162,2026-02-04,Gym membership,Health,766.3,UPI
+163,2026-01-09,Petrol,Transport,431.41,Debit Card
+164,2026-07-13,Supermarket weekly shop,Groceries,459.98,Cash
+165,2026-03-18,Big Bazaar groceries,Groceries,467.81,Credit Card
+166,2026-10-20,Metro recharge,Transport,429.17,Credit Card
+167,2026-04-18,Uber ride,Transport,342.94,Debit Card
+168,2026-03-12,Petrol,Transport,457.71,Debit Card
+169,2026-08-12,Doctor consultation,Health,455.05,Cash
+170,2026-05-04,Gym membership,Health,717.06,Credit Card
+171,2026-04-13,Exam fee,Education,717.33,Credit Card
+172,2026-02-20,Pharmacy medicines,Health,1164.22,Debit Card
+173,2026-04-11,Metro recharge,Transport,133.02,Credit Card
+174,2026-06-10,Netflix,Entertainment,656.04,Credit Card
+175,2026-07-13,Refund - Supermarket weekly shop,Groceries,-459.98,Cash
+176,2026-05-08,Metro recharge,Transport,482.77,Debit Card
+177,2026-06-09,Vegetable market,Groceries,1691.51,Cash
+178,2026-09-15,Metro recharge,Transport,536.58,Debit Card
+179,2026-07-27,Uber ride,Transport,204.18,Cash
+180,2026-01-23,Metro recharge,Transport,415.48,Credit Card
+181,2026-05-16,Auto fare,Transport,305.3,Debit Card
+182,2026-09-01,Milk and eggs,Groceries,557.81,Cash
+183,2026-01-30,Swiggy dinner,Dining,1090.0,UPI
+184,2026-02-22,Metro recharge,Transport,86.37,Debit Card
+185,2026-06-30,Month-end subscription renewal,Entertainment,499.0,Credit Card
+186,2026-09-27,Spotify subscription,Entertainment,1123.6,UPI
+187,2026-08-12,Auto fare,Transport,118.93,Debit Card
+188,2026-01-28,Exam fee,Education,877.51,Credit Card
+189,2026-05-09,Auto fare,Transport,638.31,Credit Card
+190,2026-06-29,Water bill,Utilities,1641.94,Credit Card
+191,2026-04-08,Movie tickets,Entertainment,1204.66,UPI
+192,2026-10-27,Refund - Restaurant lunch,Dining,-1475.06,Cash
+193,2026-06-21,Supermarket weekly shop,Groceries,1439.99,Credit Card
+194,24-06-2026,Auto fare,Transport,552.49,Cash
+195,2026-07-05,Metro recharge,Transport,595.78,Debit Card
+196,2026-03-09,Uber ride,Transport,522.42,UPI
+197,2026-09-25,Shoes,Shopping,2260.17,Cash
+198,2026-04-23,Flipkart order,Shopping,3184.14,Credit Card
+199,2026-04-01,Monthly house rent,Rent,15000.0,UPI
+200,2026-03-10,Clothes shopping,Shopping,2004.61,Debit Card
+201,2026-06-04,Movie tickets,Entertainment,748.97,Debit Card
+202,2026-07-05,Exam fee,Education,1073.54,UPI
+203,2026-06-17,Doctor consultation,Health,1501.63,Credit Card
+204,2026-03-30,Netflix,Entertainment,991.26,UPI
+205,2026-09-17,Vegetable market,Groceries,1658.88,Debit Card
+206,2026-03-28,Uber ride,Transport,635.72,Credit Card
+207,2026-10-31,Month-end subscription renewal,Entertainment,499.0,Credit Card
+208,2026-04-25,Supermarket weekly shop,Groceries,628.26,Cash
+209,2026-08-03,Swiggy dinner,Dining,689.05,Cash
+210,2026-10-08,Mobile recharge,Utilities,779.44,UPI
+211,2026-03-29,Auto fare,Transport,176.05,Credit Card
+212,2026-10-24,Flipkart order,Shopping,2651.98,Cash
+213,2026-09-25,Movie tickets,Entertainment,1043.6,Credit Card
+214,2026-06-11,Restaurant lunch,Dining,1044.79,Debit Card
+215,2026-06-15,Auto fare,Transport,571.76,Credit Card
+216,2026-07-05,Metro recharge,Transport,617.76,Debit Card
+217,2026-09-26,Auto fare,Transport,89.55,UPI
+218,2026-01-05,Cafe coffee,Dining,381.52,Debit Card
+219,2026-10-01,Monthly house rent,Rent,15000.0,UPI
+220,2026-08-22,Payment to R Kumar,,861.45,Credit Card
+221,2026-06-17,Doctor consultation,Health,1501.63,Credit Card
+222,2026-05-15,Online course fee,Education,1356.86,Cash
+223,2026-08-23,Auto fare,Transport,602.92,Debit Card
+224,2026-04-02,Vegetable market,Groceries,1676.21,UPI
+225,2026-05-20,Refund - Supermarket weekly shop,Groceries,-997.31,Debit Card
+226,2026-02-05,Mobile recharge,Utilities,384.69,UPI
+227,2026-10-21,Swiggy dinner,Dining,1254.95,UPI
+228,2026-05-12,Petrol,Transport,212.55,Debit Card
+229,2026-02-09,Petrol,Transport,199.88,UPI
+230,2026-09-09,Water bill,Utilities,1648.49,Credit Card
+231,2026-08-22,Flipkart order,Shopping,658.96,Cash
+232,2026-06-16,Metro recharge,Transport,67.32,Credit Card
+233,2026-08-25,Movie tickets,Entertainment,1059.86,Debit Card
+234,2026-08-28,Metro recharge,Transport,631.04,Debit Card
+235,2026-02-16,Swiggy dinner,Dining ,1324.05,UPI
+236,2026-08-22,Supermarket weekly shop,Groceries,400.7,UPI
+237,2026-03-20,Uber ride,Transport,605.46,Credit Card
+238,2026-09-11,Petrol,Transport,350.82,UPI
+239,2026-07-24,Petrol,Transport,155.38,Credit Card
+240,2026-02-04,Gym membership,Health,766.3,UPI
+241,2026-01-20,Mobile recharge,Utilities,981.77,UPI
+242,2026-02-01,Monthly house rent,Rent,15000.0,UPI
+243,2026-04-17,Mobile recharge,Utilities,220.24,Cash
+244,2026-08-12,Metro recharge,Transport,396.75,Credit Card
+245,24-01-2026,Petrol,Transport,371.74,Cash
+246,2026-08-16,Supermarket weekly shop,Groceries,410.24,UPI
+247,2026-04-30,Petrol,Transport,405.14,UPI
+248,2026-09-25,Big Bazaar groceries,Groceries,565.72,Cash
+249,2026-09-09,Vegetable market,Groceries,560.25,Credit Card
+250,2026-05-12,Milk and eggs,Groceries,810.51,Debit Card
+251,2026-04-15,Vegetable market,Groceries,1502.12,Debit Card
+252,2026-10-03,Metro recharge,Transport,552.01,Cash
+253,2026-08-19,Uber ride,Transport,534.33,UPI
+254,2026-05-18,Auto fare,Transport,468.45,Credit Card
+255,2026-02-15,Supermarket weekly shop,Groceries,481.51,Credit Card
+256,2026-01-04,Metro recharge,Transport,277.96,Debit Card
+257,2026-08-19,Water bill,Utilities,1335.2,Cash
+258,2026-05-13,Uber ride,Transport,233.72,Debit Card
+259,2026-06-11,Auto fare,Transport,542.33,Debit Card
+260,2026-05-31,Month-end subscription renewal,Entertainment,499.0,Credit Card
+261,2026-04-25,Supermarket weekly shop,Groceries,1218.98,Cash
+262,2026-04-30,Uber ride,Transport,638.43,UPI
+263,2026-06-14,Swiggy dinner,Dining,297.28,Debit Card
+264,2026-01-25,Vegetable market,Groceries,1347.21,Debit Card
+265,2026-06-03,Water bill,Utilities,1712.38,Debit Card
+266,2026-08-15,Gaming credits,Entertainment,805.64,Cash
+267,2026-07-24,Mobile recharge,Utilities,932.87,UPI
+268,2026-01-05,Uber ride,Transport,624.33,Debit Card
+269,2026-04-10,Amazon order,Shopping,2525.4,Debit Card
+270,2026-01-16,Movie tickets,Entertainment,1170.31,UPI
+271,2026-07-10,Supermarket weekly shop,,350.05,Debit Card
+272,2026-02-05,Swiggy dinner,Dining,585.72,UPI
+273,2026-06-21,Water bill,Utilities,1304.5,Cash
+274,2026-07-22,Cafe coffee,Dining,907.81,Debit Card
+275,2026-04-16,Gym membership,Health,463.1,Credit Card
+276,2026-02-19,Vegetable market,Groceries,310.79,UPI
+277,2026-05-19,Electricity bill,Utilities,1420.97,Credit Card
+278,2026-01-01,Milk and eggs,Groceries,667.34,Credit Card
+279,2026-07-26,Auto fare,,368.51,Debit Card
+280,2026-07-21,Big Bazaar groceries,Groceries,1655.11,UPI
+281,2026-07-28,Pharmacy medicines,Health,2471.31,Debit Card
+282,2026-07-15,Internet bill,Utilities,1712.67,UPI
+283,2026-03-29,Petrol,Transport,64.87,Debit Card
+284,2026-03-24,Refund - Cafe coffee,Dining,-767.31,UPI
+285,2026-09-11,Restaurant lunch,Dining,449.61,Credit Card
+286,2026-03-10,Exam fee,Education,1462.17,Debit Card
+287,2026-02-23,Milk and eggs,Groceries,898.49,Debit Card
+288,2026-04-27,Water bill,Utilities,368.86,Debit Card
+289,2026-09-27,Refund - Swiggy dinner,Dining,-535.58,UPI
+290,2026-03-27,Internet bill,Utilities,1276.47,Credit Card
+291,2026-07-02,Restaurant lunch,Dining,558.65,UPI
+292,2026-02-22,Mobile recharge,Utilities,1690.81,UPI
+293,2026-09-12,Vegetable market,Groceries,654.4,Credit Card
+294,09-02-2026,Restaurant lunch,Dining,570.82,Cash
+295,2026-06-28,Metro recharge,Transport,215.75,Cash
+296,2026-05-19,Auto fare,Transport,331.64,Cash
+297,2026-07-31,Month-end grocery top-up,Groceries,336.5,UPI
+298,2026-05-03,Spotify subscription,,1397.28,Credit Card
+299,2026-08-11,Vegetable market,GROCERIES,398.52,Debit Card
+300,2026-03-31,Month-end grocery top-up,Groceries,573.25,UPI
+301,2026-10-02,Swiggy dinner,Dining,1351.53,Debit Card
+302,2026-09-23,Electricity bill,Utilities,656.1,Credit Card
+303,2026-04-04,Exam fee,Education,1635.97,UPI
+304,2026-03-27,Milk and eggs,Groceries,366.13,Debit Card
+305,2026-06-18,Petrol,Transport,105.93,UPI
+306,2026-07-30,Supermarket weekly shop,Groceries,1549.26,Debit Card
+307,2026-09-15,Metro recharge,Transport,319.84,Credit Card
+308,2026-02-15,Mobile recharge,Utilities,1178.68,UPI
+309,2026-09-11,Vegetable market,Groceries,414.57,UPI
+310,2026-08-31,Clothes shopping,Shopping,3185.72,Debit Card
+311,2026-03-06,Supermarket weekly shop,Groceries,1127.52,Cash
+312,2026-07-28,Pharmacy medicines,Health,2471.31,Debit Card
+313,2026-05-10,Uber ride,Transport,266.53,Debit Card
+314,2026-03-24,Cafe coffee,Dining,767.31,UPI
+315,2026-02-03,Metro recharge,Transport,565.78,UPI
+316,2026-01-18,Vegetable market,Groceries,1374.03,Cash
+317,2026-01-06,Auto fare,Transport ,263.16,Debit Card
+318,2026-06-12,Auto fare,Transport,381.15,Cash
+319,2026-09-12,Metro recharge,Transport,236.24,Cash
+320,2026-03-13,Swiggy dinner,Dining,531.14,Cash
+321,2026-04-13,Uber ride,Transport,473.85,UPI
+322,2026-09-23,Metro recharge,Transport,352.73,Credit Card
+323,2026-06-15,Metro recharge,Transport,438.63,Credit Card
+324,2026-06-12,Supermarket weekly shop,Groceries,799.96,UPI
+325,2026-05-03,Swiggy dinner,Dining,353.99,Cash
+326,2026-01-05,Refund - Cafe coffee,Dining,-190.76,Debit Card
+327,2026-08-05,Petrol,Transport,184.55,UPI
+328,2026-07-15,Cafe coffee,Dining,1071.63,Cash
+329,2026-01-20,Movie tickets,Entertainment,669.44,Cash
+330,2026-05-19,Supermarket weekly shop,Groceries,804.59,Cash
+331,2026-05-04,Uber ride,Transport,164.92,Cash
+332,2026-03-08,Metro recharge,Transport,446.02,Cash
+333,2026-05-23,Gaming credits,Entertainment,543.2,Credit Card
+334,2026-05-16,Water bill,Utilities,1665.72,Credit Card
+335,2026-04-14,Petrol,Transport,248.53,Cash
+336,2026-10-14,Gaming credits,Entertainment,1153.47,Cash
+337,2026-09-27,Online course fee,Education,1682.01,Credit Card
+338,2026-05-10,Netflix,Entertainment,1099.03,Cash
+339,2026-05-20,Supermarket weekly shop,Groceries,997.31,Debit Card
+340,2026-09-27,Milk and eggs,Groceries,432.19,UPI
+341,2026-04-14,Metro recharge,Transport,174.1,Cash
+342,2026-07-02,Cafe coffee,Dining,482.45,Cash
+343,2026-08-20,Amazon order,Shopping,526.9,Debit Card
+344,2026-04-16,Uber ride,Transport,214.76,UPI
+345,2026-01-31,Month-end grocery top-up,GROCERIES,443.67,UPI
+346,2026-06-28,Vegetable market,Groceries,794.71,Cash
+347,2026-02-05,Supermarket weekly shop,Groceries,1720.27,Credit Card
+348,2026-02-14,Petrol,Transport,330.21,UPI
+349,2026-10-14,Gym membership,Health,2488.73,Credit Card
+350,2026-07-16,Water bill,Utilities,1444.83,UPI
+351,2026-10-02,Petrol,Transport,638.62,Debit Card
+352,2026-08-01,Monthly house rent,Rent,15000.0,UPI
+353,2026-01-12,Internet bill,Utilities,1063.01,UPI
+354,2026-08-14,Metro recharge,Transport,496.75,Debit Card
+355,2026-08-15,Supermarket weekly shop,Groceries,448.77,UPI
+356,2026-07-12,Auto fare,Transport,400.74,Debit Card
+357,2026-04-05,Big Bazaar groceries,Groceries,1638.99,UPI
+358,2026-04-22,Petrol,Transport,484.51,Cash
+359,2026-03-11,Gaming credits,Entertainment,1091.23,Credit Card
+360,2026-08-20,Auto fare,,67.37,Debit Card
+361,2026-08-09,Pharmacy medicines,Health,1936.37,UPI
+362,2026-10-30,Big Bazaar groceries,Groceries,922.35,Cash
+363,2026-03-01,Swiggy dinner,Dining,673.49,UPI
+364,2026-10-04,UPI-9821 payment,,656.46,UPI
+365,2026-01-03,Auto fare,Transport,547.64,Debit Card
+366,2026-07-26,Metro recharge,Transport,331.0,UPI
+367,2026-02-03,Milk and eggs,Groceries,331.55,Credit Card
+368,2026-05-15,Amazon order,Shopping,2140.44,Debit Card
+369,2026-09-12,Shoes,Shopping,2115.88,Debit Card
+370,2026-03-08,Water bill,Utilities,1178.04,UPI
+371,2026-01-08,Zomato order,,1246.56,Cash
+372,2026-03-07,Milk and eggs,Groceries,1058.11,Debit Card
+373,2026-04-15,Milk and eggs,Groceries,1427.67,Debit Card
+374,2026-08-25,Zomato order,Dining ,1348.34,Credit Card
+375,2026-06-15,Uber ride,Transport,280.15,Credit Card
+376,2026-07-31,Refund - Swiggy dinner,Dining,-1312.09,UPI
+377,2026-07-31,Swiggy dinner,Dining,1312.09,UPI
+378,2026-04-23,Supermarket weekly shop,Groceries,1041.57,Credit Card
+379,2026-01-31,Flipkart order,Shopping,3901.61,Credit Card
+380,2026-10-11,Spotify subscription,Entertainment,819.87,Cash
+381,2026-01-07,Vegetable market,Groceries,1058.03,UPI
+382,2026-01-18,Uber ride,Transport,148.04,Cash
+383,2026-06-22,Supermarket weekly shop,Groceries,919.87,Credit Card
+384,2026-09-20,Gaming credits,Entertainment,358.24,Credit Card
+385,20-06-2026,Clothes shopping,Shopping,2241.84,Credit Card
+386,2026-09-11,Uber ride,Transport,313.86,Cash
+387,2026-04-16,Zomato order,Dining,1173.73,UPI
+388,2026-06-23,Uber ride,Transport,236.45,UPI
+389,2026-06-29,Movie tickets,Entertainment,212.09,UPI
+390,2026-10-23,Vegetable market,Groceries,1438.26,Cash
+391,2026-04-25,Movie tickets,Entertainment,1431.98,Credit Card
+392,2026-10-21,Online course fee,Education,520.07,Cash
+393,2026-08-22,Metro recharge,Transport,296.49,Cash
+394,2026-07-08,Spotify subscription,Entertainment,1212.42,Credit Card
+395,2026-06-28,Uber ride,Transport,317.93,Cash
+396,2026-01-28,Auto fare,Transport,412.24,UPI
+397,2026-07-30,Auto fare,Transport,439.54,UPI
+398,2026-02-07,Flipkart order,Shopping,1335.4,Cash
+399,2026-06-15,Exam fee,Education,806.36,Debit Card
+400,2026-03-22,Metro recharge,Transport,262.21,Cash
+401,2026-09-13,Milk and eggs,Groceries,1418.71,Credit Card
+402,2026-09-21,Restaurant lunch,Dining,861.04,UPI
+403,2026-10-15,Big Bazaar groceries,Groceries,1658.79,UPI
+404,2026-05-15,Restaurant lunch,Dining,586.56,Cash
+405,2026-06-30,Month-end grocery top-up,Groceries,807.18,UPI
+406,2026-08-17,Exam fee,Education,1733.37,Debit Card
+407,07-03-2026,Refund - Milk and eggs,Groceries,-529.05,Debit Card
+408,2026-05-22,Zomato order,Dining,404.17,Credit Card
+409,2026-08-31,Month-end subscription renewal,Entertainment,499.0,Credit Card
+410,2026-04-13,Metro recharge,Transport,564.04,Cash
+411,2026-07-19,Milk and eggs,Groceries,1162.22,Debit Card
+412,2026-01-31,Month-end subscription renewal,Entertainment,499.0,Credit Card
+413,2026-05-30,Doctor consultation,Health,2101.25,UPI
+414,2026-10-09,Zomato order,Dining,1179.28,Credit Card
+415,2026-07-21,Movie tickets,Entertainment,218.28,Debit Card
+416,2026-05-19,Zomato order,Dining,397.25,Debit Card
+417,20-06-2026,Clothes shopping,Shopping,2241.84,Credit Card
+418,2026-03-20,Gym membership,Health,892.18,UPI
+419,2026-05-01,Uber ride,Transport,214.59,UPI
+420,2026-04-27,Movie tickets,Entertainment,988.8,Credit Card
+421,2026-08-14,Big Bazaar groceries,Groceries,768.82,Debit Card
+422,2026-08-06,Swiggy dinner,Dining,936.22,Cash
+423,2026-05-20,Swiggy dinner,Dining,1208.4,Cash
+424,2026-02-09,Supermarket weekly shop,Groceries,1746.54,Credit Card
+425,2026-07-01,Auto fare,Transport,371.94,Cash
+426,2026-01-08,Supermarket weekly shop,Groceries,1183.9,UPI
+427,2026-06-06,Amazon order,Shopping,2633.22,Cash
+428,2026-08-14,Milk and eggs,Groceries,1541.13,Cash
+429,2026-02-03,Internet bill,Utilities,791.24,Credit Card
+430,2026-01-01,Monthly house rent,Rent,15000.0,UPI
+431,2026-10-22,Flipkart order,Shopping,1572.74,Cash
+432,2026-09-30,Month-end subscription renewal,Entertainment,499.0,Credit Card
+433,2026-09-08,Gym membership,Health,750.09,Cash
+434,2026-10-12,Exam fee,Education,1681.75,Credit Card
+435,2026-02-20,Movie tickets,Entertainment,1061.54,Credit Card
+436,2026-05-11,Vegetable market,Groceries,1546.1,UPI
+437,2026-09-30,Month-end grocery top-up,Groceries,790.02,UPI
+438,2026-06-04,Supermarket weekly shop,Groceries,1597.37,UPI
+439,2026-02-27,Big Bazaar groceries,Groceries,1766.98,Credit Card
+440,2026-09-17,Uber ride,Transport,268.34,Debit Card
+441,2026-09-01,Monthly house rent,Rent,15000.0,UPI
+442,2026-02-05,Flipkart order,Shopping,2100.29,UPI
+443,2026-01-07,Restaurant lunch,Dining,714.32,Cash
+444,2026-10-02,Milk and eggs,Groceries,1676.09,Cash
+445,2026-05-21,Petrol,Transport,111.55,UPI
+446,2026-09-08,Supermarket weekly shop,Groceries,1183.31,UPI
+447,2026-03-04,Cafe coffee,Dining,432.14,Debit Card
+448,2026-10-20,Auto fare,Transport,194.34,Cash
+449,2026-05-31,Month-end grocery top-up,Groceries,898.17,UPI
+450,2026-02-02,Movie tickets,Entertainment,1299.31,UPI
+451,2026-01-24,Restaurant lunch,Dining,1367.17,Cash
+452,2026-05-03,Spotify subscription,Entertainment,153.61,Cash
+453,2026-05-26,Metro recharge,Transport,105.83,Credit Card
